@@ -1,0 +1,222 @@
+<svg viewBox="0 0 960 700" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0c0f1a"/>
+      <stop offset="100%" stop-color="#0e1220"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141828"/>
+      <stop offset="100%" stop-color="#0f1320"/>
+    </linearGradient>
+    <filter id="cardShadow">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#000" flood-opacity="0.6"/>
+    </filter>
+    <filter id="glow2">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="tabActive" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c83fd"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="960" height="700" fill="url(#bg2)" rx="20"/>
+  <pattern id="grid" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-width="0.3" opacity="0.04"/>
+  </pattern>
+  <rect width="960" height="700" fill="url(#grid)" rx="20"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="960" height="72" fill="#080b13" rx="20"/>
+  <rect x="0" y="52" width="960" height="20" fill="#080b13"/>
+  <text x="480" y="30" text-anchor="middle" font-family="'Courier New', monospace" font-size="20" font-weight="bold" fill="#4ade80" filter="url(#glow2)">📖  HOW TO USE</text>
+  <text x="480" y="54" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" fill="#3a5040" letter-spacing="3">AI CODE REVIEWER  ·  3 SIMPLE STEPS  ·  GET RESULTS IN SECONDS</text>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- STEP 1 — API KEY -->
+  <!-- ═══════════════════════════════════════ -->
+  <rect x="30" y="88" width="280" height="560" rx="16" fill="url(#cardGrad)" stroke="#7c83fd" stroke-width="1.5" filter="url(#cardShadow)"/>
+
+  <!-- Step badge -->
+  <rect x="30" y="88" width="280" height="50" rx="16" fill="#7c83fd" opacity="0.12"/>
+  <rect x="30" y="118" width="280" height="20" fill="#7c83fd" opacity="0.12"/>
+  <circle cx="62" cy="113" r="17" fill="#7c83fd" filter="url(#glow2)"/>
+  <text x="62" y="119" text-anchor="middle" font-family="'Courier New', monospace" font-size="15" font-weight="bold" fill="#fff">1</text>
+  <text x="185" y="119" text-anchor="middle" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#a5b4fc">API KEY SETUP</text>
+
+  <!-- Mock browser tab strip -->
+  <rect x="50" y="152" width="240" height="28" rx="6" fill="#0a0d16"/>
+  <rect x="54" y="156" width="68" height="20" rx="5" fill="url(#tabActive)"/>
+  <text x="88" y="170" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#fff">🔑 API Key</text>
+  <rect x="126" y="156" width="68" height="20" rx="5" fill="#1a1d2e"/>
+  <text x="160" y="170" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#555">🧪 Reviewer</text>
+  <rect x="198" y="156" width="68" height="20" rx="5" fill="#1a1d2e"/>
+  <text x="232" y="170" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#555">📖 How It Works</text>
+
+  <!-- Mock API key input panel -->
+  <rect x="50" y="188" width="240" height="200" rx="10" fill="#0a0d16"/>
+  <text x="170" y="210" text-anchor="middle" font-family="'Courier New', monospace" font-size="9" fill="#888">Setup Your LLM API Key</text>
+  <text x="170" y="228" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#444">stays in browser session only</text>
+
+  <rect x="62" y="238" width="216" height="28" rx="6" fill="#141828" stroke="#2d3550" stroke-width="1"/>
+  <text x="80" y="257" font-family="'Courier New', monospace" font-size="9" fill="#555">AIzaSy••••••••••••••••</text>
+  <text x="258" y="257" text-anchor="end" font-family="'Courier New', monospace" font-size="8" fill="#7c83fd">👁</text>
+
+  <rect x="62" y="274" width="103" height="24" rx="6" fill="#7c83fd"/>
+  <text x="113" y="290" text-anchor="middle" font-family="'Courier New', monospace" font-size="9" fill="#fff" font-weight="bold">✅ Save Key</text>
+  <rect x="172" y="274" width="106" height="24" rx="6" fill="#1a1d2e" stroke="#2d3550" stroke-width="1"/>
+  <text x="225" y="290" text-anchor="middle" font-family="'Courier New', monospace" font-size="9" fill="#888">🗑️ Clear Key</text>
+
+  <rect x="62" y="308" width="216" height="26" rx="6" fill="#0d2818" stroke="#1a5c36" stroke-width="1"/>
+  <text x="170" y="326" text-anchor="middle" font-family="'Courier New', monospace" font-size="9" fill="#4ade80">✅ API Key is active!</text>
+
+  <!-- Step-by-step mini -->
+  <text x="62" y="358" font-family="'Courier New', monospace" font-size="8" fill="#555" letter-spacing="2">HOW TO GET FREE KEY:</text>
+  <rect x="62" y="366" width="216" height="18" rx="4" fill="#0f1220" stroke="#1e2840" stroke-width="1"/>
+  <text x="72" y="379" font-family="'Courier New', monospace" font-size="8" fill="#7c83fd">1.</text>
+  <text x="84" y="379" font-family="'Courier New', monospace" font-size="8" fill="#888">Open aistudio.google.com</text>
+  <rect x="62" y="388" width="216" height="18" rx="4" fill="#0f1220" stroke="#1e2840" stroke-width="1"/>
+  <text x="72" y="401" font-family="'Courier New', monospace" font-size="8" fill="#7c83fd">2.</text>
+  <text x="84" y="401" font-family="'Courier New', monospace" font-size="8" fill="#888">Sign in with Gmail (free)</text>
+  <rect x="62" y="410" width="216" height="18" rx="4" fill="#0f1220" stroke="#1e2840" stroke-width="1"/>
+  <text x="72" y="423" font-family="'Courier New', monospace" font-size="8" fill="#7c83fd">3.</text>
+  <text x="84" y="423" font-family="'Courier New', monospace" font-size="8" fill="#888">Click Create API Key</text>
+  <rect x="62" y="432" width="216" height="18" rx="4" fill="#0f1220" stroke="#1e2840" stroke-width="1"/>
+  <text x="72" y="445" font-family="'Courier New', monospace" font-size="8" fill="#7c83fd">4.</text>
+  <text x="84" y="445" font-family="'Courier New', monospace" font-size="8" fill="#888">Paste &amp; click Save</text>
+
+  <!-- Tip box -->
+  <rect x="50" y="460" width="240" height="50" rx="8" fill="#060e07" stroke="#1a3a22" stroke-width="1"/>
+  <text x="60" y="477" font-family="'Courier New', monospace" font-size="8" fill="#4ade80">💡 TIP</text>
+  <text x="60" y="492" font-family="'Courier New', monospace" font-size="8" fill="#3a6a44">Free tier — no credit card needed.</text>
+  <text x="60" y="505" font-family="'Courier New', monospace" font-size="8" fill="#3a6a44">Key is never saved to server.</text>
+
+  <!-- Label arrow -->
+  <text x="170" y="560" text-anchor="middle" font-family="'Courier New', monospace" font-size="9" fill="#7c83fd" font-weight="bold">↓ DO THIS FIRST</text>
+  <text x="170" y="576" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#555">takes 2 minutes</text>
+  <text x="170" y="630" text-anchor="middle" font-family="'Courier New', monospace" font-size="9" fill="#444">Tab 1 of the app</text>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- STEP 2 — CODE REVIEWER -->
+  <!-- ═══════════════════════════════════════ -->
+  <rect x="340" y="88" width="280" height="560" rx="16" fill="url(#cardGrad)" stroke="#fbbf24" stroke-width="1.5" filter="url(#cardShadow)"/>
+  <rect x="340" y="88" width="280" height="50" rx="16" fill="#fbbf24" opacity="0.08"/>
+  <rect x="340" y="118" width="280" height="20" fill="#fbbf24" opacity="0.08"/>
+  <circle cx="372" cy="113" r="17" fill="#f59e0b" filter="url(#glow2)"/>
+  <text x="372" y="119" text-anchor="middle" font-family="'Courier New', monospace" font-size="15" font-weight="bold" fill="#fff">2</text>
+  <text x="495" y="119" text-anchor="middle" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#fde68a">CODE REVIEWER</text>
+
+  <!-- Tab strip for step 2 -->
+  <rect x="360" y="152" width="240" height="28" rx="6" fill="#0a0d16"/>
+  <rect x="364" y="156" width="68" height="20" rx="5" fill="#1a1d2e"/>
+  <text x="398" y="170" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#555">🔑 API Key</text>
+  <rect x="436" y="156" width="68" height="20" rx="5" fill="#f59e0b" opacity="0.8"/>
+  <text x="470" y="170" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#fff">🧪 Reviewer</text>
+  <rect x="508" y="156" width="68" height="20" rx="5" fill="#1a1d2e"/>
+  <text x="542" y="170" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#555">📖 How It Works</text>
+
+  <!-- Code paste area -->
+  <rect x="360" y="188" width="240" height="110" rx="8" fill="#070a10" stroke="#1e2840" stroke-width="1"/>
+  <text x="370" y="206" font-family="'Courier New', monospace" font-size="8" fill="#3a4a60">Paste your code here...</text>
+  <text x="370" y="224" font-family="'Courier New', monospace" font-size="8" fill="#4a6890">def calculate_avg(nums):</text>
+  <text x="370" y="238" font-family="'Courier New', monospace" font-size="8" fill="#4a6890">    total = 0</text>
+  <text x="370" y="252" font-family="'Courier New', monospace" font-size="8" fill="#e53e3e">    avg = total / len(nums)</text>
+  <text x="370" y="266" font-family="'Courier New', monospace" font-size="8" fill="#e53e3e">    #  ↑ bug: crashes if empty!</text>
+  <text x="370" y="280" font-family="'Courier New', monospace" font-size="8" fill="#4a6890">    return avg</text>
+
+  <!-- Language dropdown + Run button -->
+  <rect x="360" y="306" width="140" height="24" rx="6" fill="#0f1220" stroke="#2d3550" stroke-width="1"/>
+  <text x="375" y="322" font-family="'Courier New', monospace" font-size="9" fill="#888">Language: Python ▾</text>
+  <rect x="508" y="306" width="92" height="24" rx="6" fill="#7c83fd"/>
+  <text x="554" y="322" text-anchor="middle" font-family="'Courier New', monospace" font-size="9" fill="#fff" font-weight="bold">🚀 Run Agent</text>
+
+  <!-- Progress bar -->
+  <rect x="360" y="340" width="240" height="8" rx="4" fill="#1a1d2e"/>
+  <rect x="360" y="340" width="180" height="8" rx="4" fill="#7c83fd" opacity="0.8"/>
+  <text x="370" y="362" font-family="'Courier New', monospace" font-size="8" fill="#7c83fd">⚙️ Calling LLM API for each tool...</text>
+
+  <!-- Results preview -->
+  <text x="370" y="386" font-family="'Courier New', monospace" font-size="8" fill="#555" letter-spacing="2">AGENT REPORT  ·  3 TOOLS SELECTED:</text>
+
+  <rect x="360" y="392" width="113" height="50" rx="6" fill="#100808" stroke="#e53e3e" stroke-width="1"/>
+  <text x="416" y="410" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#fc8181" font-weight="bold">🐛 Bugs Found</text>
+  <text x="416" y="426" text-anchor="middle" font-family="'Courier New', monospace" font-size="7" fill="#666">Line 3: div by zero</text>
+  <text x="416" y="438" text-anchor="middle" font-family="'Courier New', monospace" font-size="7" fill="#666">Fix: check len first</text>
+
+  <rect x="482" y="392" width="113" height="50" rx="6" fill="#08100a" stroke="#4ade80" stroke-width="1"/>
+  <text x="538" y="410" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#86efac" font-weight="bold">🔒 Security</text>
+  <text x="538" y="426" text-anchor="middle" font-family="'Courier New', monospace" font-size="7" fill="#666">No issues found</text>
+  <text x="538" y="438" text-anchor="middle" font-family="'Courier New', monospace" font-size="7" fill="#3a7a50">✓ Clean</text>
+
+  <rect x="360" y="450" width="235" height="50" rx="6" fill="#0a0814" stroke="#a78bfa" stroke-width="1"/>
+  <text x="477" y="468" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#c4b5fd" font-weight="bold">🧪 Unit Tests Generated</text>
+  <text x="370" y="484" font-family="'Courier New', monospace" font-size="7" fill="#666">def test_empty_list():</text>
+  <text x="370" y="496" font-family="'Courier New', monospace" font-size="7" fill="#666">    assert calculate_avg([]) == ...</text>
+
+  <text x="480" y="558" text-anchor="middle" font-family="'Courier New', monospace" font-size="9" fill="#fbbf24" font-weight="bold">↓ PASTE &amp; CLICK RUN</text>
+  <text x="480" y="574" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#555">agent decides tools automatically</text>
+  <text x="480" y="630" text-anchor="middle" font-family="'Courier New', monospace" font-size="9" fill="#444">Tab 2 of the app</text>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- STEP 3 — LIVE DEMO / HOW IT WORKS TAB -->
+  <!-- ═══════════════════════════════════════ -->
+  <rect x="650" y="88" width="280" height="560" rx="16" fill="url(#cardGrad)" stroke="#34d399" stroke-width="1.5" filter="url(#cardShadow)"/>
+  <rect x="650" y="88" width="280" height="50" rx="16" fill="#34d399" opacity="0.08"/>
+  <rect x="650" y="118" width="280" height="20" fill="#34d399" opacity="0.08"/>
+  <circle cx="682" cy="113" r="17" fill="#34d399" filter="url(#glow2)"/>
+  <text x="682" y="119" text-anchor="middle" font-family="'Courier New', monospace" font-size="15" font-weight="bold" fill="#fff">3</text>
+  <text x="805" y="119" text-anchor="middle" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#a7f3d0">LIVE DEMO</text>
+
+  <!-- Tab strip step 3 -->
+  <rect x="670" y="152" width="240" height="28" rx="6" fill="#0a0d16"/>
+  <rect x="674" y="156" width="68" height="20" rx="5" fill="#1a1d2e"/>
+  <text x="708" y="170" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#555">🔑 API Key</text>
+  <rect x="746" y="156" width="68" height="20" rx="5" fill="#1a1d2e"/>
+  <text x="780" y="170" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#555">🧪 Reviewer</text>
+  <rect x="818" y="156" width="68" height="20" rx="5" fill="#34d399" opacity="0.8"/>
+  <text x="852" y="170" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#fff">📖 How It Works</text>
+
+  <!-- Terminal log -->
+  <rect x="670" y="188" width="240" height="150" rx="8" fill="#050810" stroke="#1e2840" stroke-width="1"/>
+  <text x="680" y="206" font-family="'Courier New', monospace" font-size="8" fill="#3a7a50" letter-spacing="1">REAL-TIME AGENT LOG</text>
+  <text x="680" y="224" font-family="'Courier New', monospace" font-size="8" fill="#4ade80">$ agent.py started</text>
+  <text x="680" y="238" font-family="'Courier New', monospace" font-size="8" fill="#4ade80">[Step 1] Reading code...</text>
+  <text x="680" y="252" font-family="'Courier New', monospace" font-size="8" fill="#4ade80">[Step 2] Asking LLM: tools?</text>
+  <text x="680" y="266" font-family="'Courier New', monospace" font-size="8" fill="#4ade80">[Step 3] LLM decided tools</text>
+  <text x="680" y="280" font-family="'Courier New', monospace" font-size="8" fill="#4ade80">[Step 4] Calling tools...</text>
+  <text x="680" y="294" font-family="'Courier New', monospace" font-size="8" fill="#4ade80">[Step 5] Collecting results</text>
+  <text x="680" y="310" font-family="'Courier New', monospace" font-size="8" fill="#ffffff" font-weight="bold">[Done!]  Report ready ✅</text>
+  <!-- Blinking cursor -->
+  <rect x="680" y="320" width="7" height="10" rx="1" fill="#4ade80" opacity="0.8"/>
+
+  <!-- Run demo button -->
+  <rect x="670" y="348" width="240" height="28" rx="8" fill="#063d20" stroke="#34d399" stroke-width="1.5"/>
+  <text x="790" y="367" text-anchor="middle" font-family="'Courier New', monospace" font-size="10" fill="#4ade80" font-weight="bold">▶️ Run Agent on Sample Code</text>
+
+  <!-- Sample buggy code preview -->
+  <text x="680" y="396" font-family="'Courier New', monospace" font-size="8" fill="#555" letter-spacing="1">PRELOADED BUGGY CODE:</text>
+  <rect x="670" y="402" width="240" height="90" rx="6" fill="#050810" stroke="#1e2840" stroke-width="1"/>
+  <text x="680" y="420" font-family="'Courier New', monospace" font-size="7.5" fill="#6a8aaa">def calculate_average(nums):</text>
+  <text x="680" y="434" font-family="'Courier New', monospace" font-size="7.5" fill="#e53e3e">    avg = total / len(nums)  # 🐛</text>
+  <text x="680" y="450" font-family="'Courier New', monospace" font-size="7.5" fill="#e53e3e">    password = "admin123"    # 🔒</text>
+  <text x="680" y="464" font-family="'Courier New', monospace" font-size="7.5" fill="#e53e3e">    if user["name"] = name:  # 🐛</text>
+  <text x="680" y="480" font-family="'Courier New', monospace" font-size="7.5" fill="#888">        return user</text>
+
+  <rect x="670" y="502" width="240" height="44" rx="6" fill="#050c09" stroke="#1a3a22" stroke-width="1"/>
+  <text x="790" y="520" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#4ade80">3 bugs hidden in sample code:</text>
+  <text x="790" y="534" text-anchor="middle" font-family="'Courier New', monospace" font-size="7.5" fill="#888">div/0  ·  hardcoded password  ·  = vs ==</text>
+
+  <text x="790" y="558" text-anchor="middle" font-family="'Courier New', monospace" font-size="9" fill="#34d399" font-weight="bold">↓ TRY THE LIVE DEMO</text>
+  <text x="790" y="574" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#555">no code needed to test</text>
+  <text x="790" y="630" text-anchor="middle" font-family="'Courier New', monospace" font-size="9" fill="#444">Tab 3 of the app</text>
+
+  <!-- Bottom quick start -->
+  <rect x="30" y="655" width="900" height="35" rx="10" fill="#080c14" stroke="#1e2840" stroke-width="1"/>
+  <text x="480" y="672" text-anchor="middle" font-family="'Courier New', monospace" font-size="10" fill="#4a5270">🚀</text>
+  <text x="500" y="672" font-family="'Courier New', monospace" font-size="10" fill="#4a5270">  QUICK START:  </text>
+  <text x="590" y="672" font-family="'Courier New', monospace" font-size="10" fill="#7c83fd">pip install -r requirements.txt</text>
+  <text x="765" y="672" font-family="'Courier New', monospace" font-size="10" fill="#555">  →  </text>
+  <text x="790" y="672" font-family="'Courier New', monospace" font-size="10" fill="#4ade80">streamlit run app.py</text>
+</svg>
