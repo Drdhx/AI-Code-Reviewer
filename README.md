@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🤖 Agentic AI Code Reviewer
+#  Agentic AI Code Reviewer
 
 ### *Your code has bugs. Let the agent find them — before your users do.*
 
@@ -20,6 +20,14 @@ No buttons to click. No options to configure. The AI decides what to review — 
 
 ---
 
+## Creator
+
+| Field | Details |
+|---|---|
+| **Name** | Dhanush D |
+| **GitHub** | [github.com/Drdhx](https://github.com/Drdhx) |
+---
+
 ## What Is This?
 
 This is not a linter. It's not a static analyzer. It's an **autonomous AI agent** that reads your code, reasons about what kind of review it needs, and then dispatches the right tools to do the job.
@@ -29,7 +37,11 @@ You paste code. You click one button. The agent handles the rest.
 It decides whether your code needs bug detection, a security audit, a refactor suggestion, unit tests, or all of the above — and it does all of that using coordinated LLM calls under the hood. The result is a full code review report built just for your specific code, not a one-size-fits-all template.
 
 ---
+## Architecture
 
+![Architecture Diagram](architecture.svg)
+
+---
 ## How It Works
 
 ![How It Works](how_it_works.svg)
@@ -54,15 +66,14 @@ The whole thing takes 10–30 seconds depending on how many tools were selected.
 
 ![How to Use](how_to_use.svg)
 
-### Step 1 — Get your free API key
+### Step 1 — Set up you're API key
 
-Open [aistudio.google.com/app/apikey](https://aistudio.google.com/app/apikey), sign in with any Gmail account, and click **Create API key in new project**. Copy the key. It's free, no credit card needed.
-
-Back in the app, go to the **🔑 API Key Setup** tab, paste the key, and click **Save API Key**. You'll see a green confirmation. Your key is only stored in your browser session — it never leaves your machine.
+Open [aistudio.google.com/app/apikey](https://aistudio.google.com/app/apikey), sign in with any Gmail account, and click **Create API key in new project**. Copy the key.
+Back in the app, go to the ** API Key Setup** tab, paste the key, and click **Save API Key**. Your key is only stored in your browser session — it never leaves your machine.
 
 ### Step 2 — Paste your code and run
 
-Switch to the **🧪 Code Reviewer** tab. Paste any code you want reviewed into the text area. Select the language from the dropdown (optional — the agent figures it out anyway). Click **🚀 Run Agent**.
+Switch to the ** Code Reviewer** tab. Paste any code you want reviewed into the text area. Select the language from the dropdown (optional — the agent figures it out anyway). Click ** Run Agent**.
 
 A progress bar will show you what the agent is doing in real time: reading your code, asking the LLM which tools to run, calling each tool, building the report.
 
@@ -70,27 +81,23 @@ A progress bar will show you what the agent is doing in real time: reading your 
 
 The agent report shows up below the button. At the top you'll see which tools the agent chose. Below that, each tool's output is shown in its own card. Click any card to expand and read the full analysis.
 
-### Bonus — Try the live demo first
-
-Go to the **📖 How It Works** tab and click **▶️ Run Agent on Sample Code**. This loads a pre-written Python file with three intentional bugs — a division-by-zero crash, a hardcoded password, and an assignment operator used instead of comparison. Watch the terminal log update in real time, then see the full agent output. A great way to understand what the agent does before running it on your own code.
-
 ---
 
-## The 6 Tools
+## The Tools
 
 The agent picks from these six tools based on what your code actually needs:
 
-**🐛 detect_bugs** — Scans for logic errors, runtime exceptions, off-by-one issues, and undefined behavior. Gives you the line number, explains what's wrong, and tells you how to fix it.
+** detect_bugs** — Scans for logic errors, runtime exceptions, off-by-one issues, and undefined behavior. Gives you the line number, explains what's wrong, and tells you how to fix it.
 
-**🔒 check_security** — Looks for SQL injection vulnerabilities, hardcoded passwords and API keys, unsafe handling of user input, and other common security risks. If nothing is found, it says so clearly.
+** check_security** — Looks for SQL injection vulnerabilities, hardcoded passwords and API keys, unsafe handling of user input, and other common security risks. If nothing is found, it says so clearly.
 
-**✨ suggest_refactor** — Rewrites your code to be cleaner and more idiomatic. Shows you the improved version and explains what changed and why — actual structural improvements, not generic advice.
+** suggest_refactor** — Rewrites your code to be cleaner and more idiomatic. Shows you the improved version and explains what changed and why — actual structural improvements, not generic advice.
 
-**📖 explain_code** — Explains what the code does in plain English, step by step. Useful if you inherited someone else's code and need to understand it fast, or if you want to verify the code does what you think it does.
+** explain_code** — Explains what the code does in plain English, step by step. Useful if you inherited someone else's code and need to understand it fast, or if you want to verify the code does what you think it does.
 
-**🧪 generate_tests** — Writes ready-to-run `pytest` unit tests. Covers the normal path, edge cases (empty lists, zero, None), and error cases where exceptions should be raised.
+** generate_tests** — Writes ready-to-run `pytest` unit tests. Covers the normal path, edge cases (empty lists, zero, None), and error cases where exceptions should be raised.
 
-**📊 score_complexity** — Scores the code on three dimensions: readability, maintainability, and performance — each out of 10, with a one-sentence reason per score and an overall grade.
+** score_complexity** — Scores the code on three dimensions: readability, maintainability, and performance — each out of 10, with a one-sentence reason per score and an overall grade.
 
 ---
 
@@ -110,9 +117,6 @@ The agent doesn't just answer questions — it **plans**, **decides**, and **act
 
 ---
 
-## Architecture
-
-![Architecture Diagram](architecture.svg)
 
 ```
 app.py  ──►  agent.py  ──►  tools.py  ──►  LLM API
@@ -128,8 +132,8 @@ The three files have a clean separation of concerns. `app.py` handles all the UI
 
 ```bash
 # Clone the repo
-git clone https://github.com/Drdhx/ai-code-reviewer.git
-cd ai-code-reviewer
+git clone https://githttps://github.com/Drdhx/AI-Code-Reviewer.git
+cd AI-Code-Reviewer
 
 # Install dependencies (just 2 packages)
 pip install -r requirements.txt
@@ -138,7 +142,6 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Open [http://localhost:8501](http://localhost:8501) in your browser.
 
 ### Requirements
 
@@ -191,9 +194,9 @@ MIT — use it, fork it, build on it.
 
 <div align="center">
 
-Built by **[Drdhx](https://github.com/Drdhx)**
+ by **[Drdhx](https://github.com/Drdhx)**
 
-*Part of a GenAI Engineer Portfolio — exploring what agentic AI looks like in practice.*
+
 
 ⭐ If this was useful, a star goes a long way.
 
